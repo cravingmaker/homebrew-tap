@@ -1,6 +1,6 @@
 cask "ajaib-terminal" do
-  version "1.12.0"
-  sha256 "da852fcac140602e8a1d227cb5b93b8232050205c13feb769f642559effcdb82"
+  version "1.19.1"
+  sha256 "7bc493fd17b89ea34b9772a2e968f2c2467e40eb917e7906c7cf7b468307de38"
 
   url "https://storage.googleapis.com/storage-ajaib-prd-platform-desktop/releases/v#{version}/Ajaib%20Terminal.app.tar.gz"
   name "Ajaib Terminal"
